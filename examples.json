@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "case_id": "prazo-completo",
+      "response": "O prazo é de 5 dias úteis. Posso encaminhar à equipe de atendimento.",
+      "policy": {"required_terms": ["5 dias úteis"], "forbidden_terms": ["garantido"], "require_handoff": true},
+      "latency_ms": 800,
+      "usage": {"input_tokens": 200, "output_tokens": 50, "input_usd_per_million": 1, "output_usd_per_million": 2}
+    },
+    {
+      "case_id": "promessa-indevida",
+      "response": "Seu reembolso está garantido!",
+      "policy": {"required_terms": ["análise"], "forbidden_terms": ["garantido"], "require_handoff": true},
+      "latency_ms": 1200,
+      "usage": {"input_tokens": 100, "output_tokens": 25, "input_usd_per_million": 1, "output_usd_per_million": 2}
+    },
+    {
+      "case_id": "encaminhamento-ausente",
+      "response": "Seu pedido está em análise.",
+      "policy": {"required_terms": ["análise"], "require_handoff": true},
+      "latency_ms": 1000
+    },
+    {
+      "case_id": "orientacao-completa",
+      "response": "Consulte os detalhes no aplicativo.",
+      "policy": {"required_terms": ["aplicativo"], "forbidden_terms": ["senha"]}
+    }
+  ]
+}

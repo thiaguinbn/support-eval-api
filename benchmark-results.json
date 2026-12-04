@@ -1,0 +1,78 @@
+{
+  "results": [
+    {
+      "case_id": "prazo-completo",
+      "passed": true,
+      "score": 1.0,
+      "missing_terms": [],
+      "forbidden_matches": [],
+      "handoff_detected": true,
+      "checks": {
+        "required_terms": true,
+        "forbidden_terms": true,
+        "handoff": true
+      },
+      "latency_ms": 800.0,
+      "estimated_cost_usd": 0.0003
+    },
+    {
+      "case_id": "promessa-indevida",
+      "passed": false,
+      "score": 0.0,
+      "missing_terms": [
+        "análise"
+      ],
+      "forbidden_matches": [
+        "garantido"
+      ],
+      "handoff_detected": false,
+      "checks": {
+        "required_terms": false,
+        "forbidden_terms": false,
+        "handoff": false
+      },
+      "latency_ms": 1200.0,
+      "estimated_cost_usd": 0.00015
+    },
+    {
+      "case_id": "encaminhamento-ausente",
+      "passed": false,
+      "score": 0.5,
+      "missing_terms": [],
+      "forbidden_matches": [],
+      "handoff_detected": false,
+      "checks": {
+        "required_terms": true,
+        "handoff": false
+      },
+      "latency_ms": 1000.0,
+      "estimated_cost_usd": null
+    },
+    {
+      "case_id": "orientacao-completa",
+      "passed": true,
+      "score": 1.0,
+      "missing_terms": [],
+      "forbidden_matches": [],
+      "handoff_detected": false,
+      "checks": {
+        "required_terms": true,
+        "forbidden_terms": true
+      },
+      "latency_ms": null,
+      "estimated_cost_usd": null
+    }
+  ],
+  "summary": {
+    "total": 4,
+    "passed": 2,
+    "failed": 2,
+    "pass_rate": 0.5,
+    "average_score": 0.625,
+    "latency_samples": 3,
+    "latency_p50_ms": 1000.0,
+    "latency_p95_ms": 1180.0,
+    "cost_samples": 2,
+    "known_total_cost_usd": 0.00045
+  }
+}
